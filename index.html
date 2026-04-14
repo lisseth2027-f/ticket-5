@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Access Control</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <form>
+        <h1>Subscription Access Control</h1>
+        <label for="isPaid_1">Plan</label>
+        <select name="isPaid_1" id="isPaid_1">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+        <label for="Plan">Plan</label>
+        <select name="Plan" id="Plan">
+            <option value="Premium">Premium</option>
+            <option value="Basic">Basic</option>
+        </select>
+
+        <button type="button" onclick="accessLevel()">Calculate</button>
+
+        <p id="accessLevel"></p>
+    </form>
+    <script src="js/ticket5.js"></script>
+</body>
+</html>
